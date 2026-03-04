@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaSaaS – The #1 AI Platform for Enterprise</title>
+    <meta name="description"
+        content="NovaSaaS is the highest-performing AI platform for enterprise, delivering superior automation and accuracy than any other solution." />
+
+    <!-- Tailwind (for utility classes used alongside custom CSS) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: all themes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Saira:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=DM+Serif+Display:ital@0;1&family=Space+Grotesk:wght@300..700&family=Syne:wght@400..800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=IBM+Plex+Mono:wght@300;400;500;600&family=Outfit:wght@300..700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Aurora / particle canvas background -->
+    <canvas id="aurora-canvas"></canvas>
+
+    <!-- Custom cursor elements -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"></div>
+    <!-- Scroll progress bar -->
+    <div id="scroll-progress"></div>
+
+
+
+    <!-- ============================================================
+     ANNOUNCEMENT BAR
+============================================================ -->
+    <div class="announcement-bar" id="announcement-bar">
+        See how we've advanced NovaSaaS's ability to resolve complex queries.
+        <a href="#features">Watch now →</a>
+        <button class="announcement-close" id="close-announcement" aria-label="Close">×</button>
+    </div>
+
+    <!-- ============================================================
+     NAVBAR
+============================================================ -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="navbar-logo">
+            <!-- Logo mark -->
+            <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14 2L4 8V20L14 26L24 20V8L14 2Z" stroke="white" stroke-width="1.5" fill="none" />
+                <path d="M14 7L9 10V16L14 19L19 16V10L14 7Z" fill="white" opacity="0.5" />
+                <circle cx="14" cy="14" r="2" fill="white" />
+            </svg>
+            NovaSaaS
+        </a>
+
+        <!-- Desktop nav -->
+        <div class="navbar-nav" id="navbar-nav">
+
+            <!-- Product Mega Menu -->
+            <div class="nav-group" id="mega-product">
+                <button class="nav-item has-dropdown" aria-haspopup="true" aria-expanded="false" data-mega="product">
+                    Product
+                </button>
+                <div class="mega-menu" id="mega-menu-product" role="region" aria-label="Product menu">
+                    <div class="mega-inner">
+                        <div class="mega-col mega-col--featured">
+                            <div class="mega-featured-label">Platform</div>
+                            <a href="#features" class="mega-featured-item">
+                                <span class="mega-icon" style="background:linear-gradient(135deg,#ff4d00,#f97316);">
+                                    <i class="fa-solid fa-robot"></i>
+                                </span>
+                                <span>
+                                    <strong>AI Agent</strong>
+                                    <em>Resolve queries instantly, at scale</em>
+                                </span>
+                            </a>
+                            <a href="#features" class="mega-featured-item">
+                                <span class="mega-icon" style="background:linear-gradient(135deg,#6366f1,#8b5cf6);">
+                                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                </span>
+                                <span>
+                                    <strong>Autopilot Mode</strong>
+                                    <em>Fully autonomous ticket resolution</em>
+                                </span>
+                            </a>
+                            <a href="#features" class="mega-featured-item">
+                                <span class="mega-icon" style="background:linear-gradient(135deg,#0ea5e9,#3b82f6);">
+                                    <i class="fa-solid fa-chart-line"></i>
+                                </span>
+                                <span>
+                                    <strong>Analytics Hub</strong>
+                                    <em>Real-time performance insights</em>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="mega-col">
+                            <div class="mega-col-title">Channels</div>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-envelope"></i> Email</a>
+                            <a href="#" class="mega-link"><i class="fa-brands fa-slack"></i> Slack</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-comments"></i> Live Chat</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-phone"></i> Voice</a>
+                            <a href="#" class="mega-link"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                        </div>
+                        <div class="mega-col">
+                            <div class="mega-col-title">Capabilities</div>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-brain"></i> Knowledge Base AI</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-lock"></i> Security & Compliance</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-globe"></i> Multilingual Support</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-plug"></i> Custom Integrations</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-sliders"></i> Workflow Builder</a>
+                        </div>
+                        <div class="mega-col mega-col--cta">
+                            <div class="mega-col-title">What's New</div>
+                            <div class="mega-badge-card">
+                                <span class="mega-new-badge">New</span>
+                                <p class="mega-card-text">Voice AI now supports 42 languages with sub-100ms latency.</p>
+                                <a href="#" class="mega-card-link">Read the announcement →</a>
+                            </div>
+                            <div class="mega-stat-row">
+                                <span>94%</span><em>Resolution rate</em>
+                            </div>
+                            <div class="mega-stat-row">
+                                <span>38s</span><em>Avg. resolution time</em>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Technology Mega Menu -->
+            <div class="nav-group" id="mega-technology">
+                <button class="nav-item has-dropdown" aria-haspopup="true" aria-expanded="false" data-mega="technology">
+                    AI Technology
+                </button>
+                <div class="mega-menu" id="mega-menu-technology" role="region" aria-label="AI Technology menu">
+                    <div class="mega-inner">
+                        <div class="mega-col mega-col--featured">
+                            <div class="mega-featured-label">Core Engine</div>
+                            <a href="#technology" class="mega-featured-item">
+                                <span class="mega-icon" style="background:linear-gradient(135deg,#8b5cf6,#c084fc);">
+                                    <i class="fa-solid fa-microchip"></i>
+                                </span>
+                                <span>
+                                    <strong>NovaMind™ Engine</strong>
+                                    <em>Our proprietary LLM trained on 50B support interactions</em>
+                                </span>
+                            </a>
+                            <a href="#technology" class="mega-featured-item">
+                                <span class="mega-icon" style="background:linear-gradient(135deg,#10b981,#34d399);">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                </span>
+                                <span>
+                                    <strong>Trust & Safety</strong>
+                                    <em>Enterprise-grade guardrails & hallucination prevention</em>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="mega-col">
+                            <div class="mega-col-title">Research</div>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-flask"></i> AI Research Lab ↗</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-file-lines"></i> Whitepapers</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-trophy"></i> Benchmarks</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-code-branch"></i> Open Source</a>
+                        </div>
+                        <div class="mega-col">
+                            <div class="mega-col-title">For Developers</div>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-book"></i> API Docs ↗</a>
+                            <a href="#" class="mega-link"><i class="fa-brands fa-github"></i> GitHub ↗</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-terminal"></i> SDKs & Libraries</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-webhook"></i> Webhooks</a>
+                        </div>
+                        <div class="mega-col mega-col--cta">
+                            <div class="mega-col-title">Benchmarks</div>
+                            <div class="mega-bench-row">
+                                <div class="mega-bench-bar-wrap">
+                                    <span>NovaSaaS</span>
+                                    <div class="mega-bench-bar"><div style="width:94%;background:linear-gradient(90deg,#ff4d00,#f97316)"></div></div>
+                                    <span>94%</span>
+                                </div>
+                                <div class="mega-bench-bar-wrap">
+                                    <span>Competitor A</span>
+                                    <div class="mega-bench-bar"><div style="width:61%;background:rgba(255,255,255,0.15)"></div></div>
+                                    <span>61%</span>
+                                </div>
+                                <div class="mega-bench-bar-wrap">
+                                    <span>Competitor B</span>
+                                    <div class="mega-bench-bar"><div style="width:48%;background:rgba(255,255,255,0.15)"></div></div>
+                                    <span>48%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Solutions Mega Menu -->
+            <div class="nav-group" id="mega-solutions">
+                <button class="nav-item has-dropdown" aria-haspopup="true" aria-expanded="false" data-mega="solutions">
+                    Solutions
+                </button>
+                <div class="mega-menu" id="mega-menu-solutions" role="region" aria-label="Solutions menu">
+                    <div class="mega-inner">
+                        <div class="mega-col mega-col--featured">
+                            <div class="mega-featured-label">By Use Case</div>
+                            <a href="#integrations" class="mega-featured-item">
+                                <span class="mega-icon" style="background:linear-gradient(135deg,#f59e0b,#fbbf24);">
+                                    <i class="fa-solid fa-headset"></i>
+                                </span>
+                                <span>
+                                    <strong>Customer Support</strong>
+                                    <em>Deflect 90% of tickets automatically</em>
+                                </span>
+                            </a>
+                            <a href="#integrations" class="mega-featured-item">
+                                <span class="mega-icon" style="background:linear-gradient(135deg,#ec4899,#f43f5e);">
+                                    <i class="fa-solid fa-store"></i>
+                                </span>
+                                <span>
+                                    <strong>E-commerce</strong>
+                                    <em>Returns, tracking & order support</em>
+                                </span>
+                            </a>
+                            <a href="#integrations" class="mega-featured-item">
+                                <span class="mega-icon" style="background:linear-gradient(135deg,#14b8a6,#06b6d4);">
+                                    <i class="fa-solid fa-building-columns"></i>
+                                </span>
+                                <span>
+                                    <strong>Fintech & Banking</strong>
+                                    <em>Compliant AI for regulated industries</em>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="mega-col">
+                            <div class="mega-col-title">By Industry</div>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-cart-shopping"></i> Retail</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-plane"></i> Travel & Hospitality</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-hospital"></i> Healthcare</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-graduation-cap"></i> EdTech</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-gamepad"></i> Gaming</a>
+                        </div>
+                        <div class="mega-col">
+                            <div class="mega-col-title">Integrations</div>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-z"></i> Zendesk</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-s"></i> Salesforce</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-i"></i> Intercom</a>
+                            <a href="#" class="mega-link"><i class="fa-brands fa-jira"></i> Jira</a>
+                            <a href="#" class="mega-link"><i class="fa-solid fa-ellipsis"></i> 200+ more →</a>
+                        </div>
+                        <div class="mega-col mega-col--cta">
+                            <div class="mega-col-title">Customer Story</div>
+                            <div class="mega-badge-card">
+                                <div class="mega-quote-avatar" style="background:linear-gradient(135deg,#3b82f6,#8b5cf6);">S</div>
+                                <p class="mega-card-text">"Response time dropped from 4 hours to 38 seconds."</p>
+                                <p class="mega-card-attr">Sarah Chen · CTO, Launchify</p>
+                                <a href="#testimonials" class="mega-card-link">Read case study →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#testimonials" class="nav-item">Customers</a>
+            <a href="#pricing" class="nav-item">Pricing</a>
+        </div>
+
+        <div class="navbar-actions">
+            <!-- Theme Switcher — inline in navbar -->
+            <div id="theme-switcher" class="theme-switcher-nav" aria-label="Theme switcher">
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Change theme" title="Change theme">
+                    <i class="fa-solid fa-palette"></i>
+                    <span class="theme-toggle-label">Theme</span>
+                </button>
+                <div class="theme-panel" id="theme-panel" role="dialog" aria-label="Choose a theme">
+                    <div class="theme-panel-header">
+                        <span class="theme-panel-title">Choose theme</span>
+                        <button class="theme-panel-close" id="theme-panel-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+                    <div class="theme-grid">
+                        <button class="theme-swatch active" data-theme="default" title="Deep Space">
+                            <span class="swatch-preview" style="background:linear-gradient(135deg,#000c19 50%,#ff4d00 100%)"></span>
+                            <span class="swatch-name">Deep Space</span>
+                        </button>
+                        <button class="theme-swatch" data-theme="emerald" title="Emerald Night">
+                            <span class="swatch-preview" style="background:linear-gradient(135deg,#020f0a 50%,#00c97a 100%)"></span>
+                            <span class="swatch-name">Emerald</span>
+                        </button>
+                        <button class="theme-swatch" data-theme="arctic" title="Arctic Frost">
+                            <span class="swatch-preview" style="background:linear-gradient(135deg,#f0f4f8 50%,#0077ff 100%)"></span>
+                            <span class="swatch-name">Arctic</span>
+                        </button>
+                        <button class="theme-swatch" data-theme="dusk" title="Crimson Dusk">
+                            <span class="swatch-preview" style="background:linear-gradient(135deg,#0d0008 50%,#e63059 100%)"></span>
+                            <span class="swatch-name">Crimson</span>
+                        </button>
+                        <button class="theme-swatch" data-theme="amber" title="Amber Noir">
+                            <span class="swatch-preview" style="background:linear-gradient(135deg,#0c0800 50%,#f5a623 100%)"></span>
+                            <span class="swatch-name">Amber</span>
+                        </button>
+                        <button class="theme-swatch" data-theme="ivory" title="Ivory Editorial">
+                            <span class="swatch-preview" style="background:linear-gradient(135deg,#faf8f3 50%,#1a1a1a 100%)"></span>
+                            <span class="swatch-name">Ivory</span>
+                        </button>
+                    </div>
+                    <div class="theme-panel-footer">
+                        <span id="theme-label">Deep Space</span>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar-divider"></div>
+            <a href="#contact" class="btn-ghost">Contact sales</a>
+            <a href="#demo" class="btn-ghost">View demo</a>
+            <a href="#pricing" class="btn-primary">Start free trial</a>
+        </div>
+
+        <!-- Mobile hamburger -->
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- ============================================================
+     MOBILE MENU OVERLAY
+============================================================ -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="navbar-logo"
+                style="font-family:var(--font-serif);font-size:20px;font-weight:700;">NovaSaaS</span>
+            <button id="mobile-close-btn"
+                style="background:none;border:none;color:white;font-size:24px;cursor:pointer;"><i
+                    class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="mobile-nav-links">
+            <a href="#features" class="mobile-nav-link" onclick="closeMobileMenu()">Product</a>
+            <a href="#technology" class="mobile-nav-link" onclick="closeMobileMenu()">AI Technology</a>
+            <a href="#integrations" class="mobile-nav-link" onclick="closeMobileMenu()">Solutions</a>
+            <a href="#testimonials" class="mobile-nav-link" onclick="closeMobileMenu()">Customers</a>
+            <a href="#pricing" class="mobile-nav-link" onclick="closeMobileMenu()">Pricing</a>
+        </div>
+        <div class="mobile-menu-actions">
+            <a href="#pricing" class="btn-primary" style="text-align:center;padding:14px;"
+                onclick="closeMobileMenu()">Start free trial</a>
+            <a href="#demo" class="btn-outline" style="text-align:center;padding:14px;" onclick="closeMobileMenu()">View
+                demo</a>
+        </div>
+    </div>
+
+    <!-- ============================================================
+     HERO SECTION
+============================================================ -->
+    <section class="hero" id="home">
+        <div class="hero-badges reveal">
+            <span class="hero-badge">1 in Bake-offs</span>
+            <span class="hero-badge">1 in Benchmarks</span>
+            <span class="hero-badge">1 for Complex Queries</span>
+            <span class="hero-badge">1 on G2</span>
+        </div>
+
+        <h1 class="hero-title reveal reveal-delay-1">
+            The #1 AI Platform for<br>all your enterprise needs
+        </h1>
+
+        <div class="hero-cta-group reveal reveal-delay-2">
+            <a href="#pricing" class="btn-hero-primary">Start free trial</a>
+            <a href="#demo" class="btn-hero-outline"><i class="fa-solid fa-play mr-2"></i> View demo</a>
+        </div>
+
+        <!-- Animated chat pill -->
+        <div class="hero-chat-pill">
+            <input type="text" placeholder="Can NovaSaaS integrate with my helpdesk?" id="chat-demo-input" readonly />
+            <button aria-label="Send">
+                <i class="fa-solid fa-arrow-up" style="font-size:11px;"></i>
+            </button>
+        </div>
+
+        <div class="hero-grain"></div>
+        <div class="hero-bottom-fade"></div>
+    </section>
+
+    <!-- ============================================================
+     LOGOS STRIP
+============================================================ -->
+    <div class="logos-strip">
+        <p class="logos-strip-label">Trusted by world-class teams</p>
+        <div class="logos-strip-inner">
+            <div class="logos-track" id="logos-track">
+                <span class="logo-item">Anthropic</span>
+                <span class="logo-item">Asana</span>
+                <span class="logo-item">Autodesk</span>
+                <span class="logo-item">Clay</span>
+                <span class="logo-item">Consensys</span>
+                <span class="logo-item">DoorDash</span>
+                <span class="logo-item">Gamma</span>
+                <span class="logo-item">LaunchDarkly</span>
+                <span class="logo-item">Linear</span>
+                <span class="logo-item">Lovable</span>
+                <span class="logo-item">Mercury</span>
+                <span class="logo-item">Miro</span>
+                <span class="logo-item">Monday.com</span>
+                <span class="logo-item">Riot Games</span>
+                <span class="logo-item">Snowflake</span>
+                <span class="logo-item">Toast</span>
+                <span class="logo-item">Vanta</span>
+                <span class="logo-item">Xero</span>
+                <!-- Duplicate for seamless loop -->
+                <span class="logo-item">Anthropic</span>
+                <span class="logo-item">Asana</span>
+                <span class="logo-item">Autodesk</span>
+                <span class="logo-item">Clay</span>
+                <span class="logo-item">Consensys</span>
+                <span class="logo-item">DoorDash</span>
+                <span class="logo-item">Gamma</span>
+                <span class="logo-item">LaunchDarkly</span>
+                <span class="logo-item">Linear</span>
+                <span class="logo-item">Lovable</span>
+                <span class="logo-item">Mercury</span>
+                <span class="logo-item">Miro</span>
+                <span class="logo-item">Monday.com</span>
+                <span class="logo-item">Riot Games</span>
+                <span class="logo-item">Snowflake</span>
+                <span class="logo-item">Toast</span>
+                <span class="logo-item">Vanta</span>
+                <span class="logo-item">Xero</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================
+     FEATURES — cream section with sticky sidebar
+============================================================ -->
+    <div class="section-with-sidebar" id="features">
+
+        <!-- Sticky sidebar -->
+        <aside class="section-sidebar">
+            <nav class="section-sidebar-nav">
+                <div class="sidebar-item active" data-section="capabilities" id="sidebar-01">
+                    <span class="sidebar-item-num">01</span>
+                    Capabilities
+                </div>
+                <div class="sidebar-item" data-section="performance" id="sidebar-02">
+                    <span class="sidebar-item-num">02</span>
+                    Performance
+                </div>
+                <div class="sidebar-item" data-section="integrations" id="sidebar-03">
+                    <span class="sidebar-item-num">03</span>
+                    Integrations
+                </div>
+                <div class="sidebar-item" data-section="technology" id="sidebar-04">
+                    <span class="sidebar-item-num">04</span>
+                    Technology
+                </div>
+                <div class="sidebar-item" data-section="team" id="sidebar-05">
+                    <span class="sidebar-item-num">05</span>
+                    AI Team
+                </div>
+                <div class="sidebar-item" data-section="pricing" id="sidebar-06">
+                    <span class="sidebar-item-num">06</span>
+                    Pricing
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main content area -->
+        <main>
+
+            <!-- 01 CAPABILITIES -->
+            <section class="section-content" id="capabilities" data-sidebar-target="01">
+                <div class="section-eyebrow reveal">Capabilities</div>
+                <h2 class="section-heading reveal reveal-delay-1">
+                    NovaSaaS resolves the most<br>complex queries on every channel
+                </h2>
+                <p class="section-body reveal reveal-delay-2">
+                    <span class="section-step-num">01</span>
+                    NovaSaaS handles even the most complex queries through a
+                    continuous improvement loop. Train on your procedures, knowledge,
+                    and policies, test performance before launch, deploy across every
+                    channel, then analyze and improve—so every query is resolved
+                    accurately and consistently.
+                </p>
+                <a href="#" class="btn-dark reveal reveal-delay-3">Explore all capabilities →</a>
+
+                <hr class="section-divider" />
+
+                <div class="step-item reveal">
+                    <h3 class="step-title">1. Train</h3>
+                    <p class="step-body">Train NovaSaaS to resolve even the most complex queries with your procedures,
+                        knowledge, and policies. Set guardrails, tone, and brand voice.</p>
+                    <a href="#" class="step-link">Learn more</a>
+                </div>
+                <div class="step-item reveal reveal-delay-1">
+                    <h3 class="step-title">2. Test</h3>
+                    <p class="step-body">Simulate real conversations and validate accuracy before you go live. Catch
+                        edge cases and fine-tune responses with our built-in testing suite.</p>
+                    <a href="#" class="step-link">Learn more</a>
+                </div>
+                <div class="step-item reveal reveal-delay-2">
+                    <h3 class="step-title">3. Deploy</h3>
+                    <p class="step-body">Go live across web chat, email, voice, and social channels in hours—not months.
+                        One platform, every channel, consistent quality.</p>
+                    <a href="#" class="step-link">Learn more</a>
+                </div>
+                <div class="step-item reveal reveal-delay-3">
+                    <h3 class="step-title">4. Improve</h3>
+                    <p class="step-body">AI-powered insights surface gaps and opportunities automatically. Close the
+                        loop with continuous learning without manual effort.</p>
+                    <a href="#" class="step-link">Learn more</a>
+                </div>
+
+
+            </section>
+
+            <!-- 02 PERFORMANCE -->
+            <section class="section-content" id="performance" data-sidebar-target="02"
+                style="border-top:1px solid var(--border-cream);">
+                <div class="section-eyebrow reveal">Performance</div>
+                <h2 class="section-heading reveal reveal-delay-1">
+                    NovaSaaS outperforms every competitor.<br>Every time.
+                </h2>
+                <p class="section-body reveal reveal-delay-2">
+                    Resolution rate based on independent testing conducted by NovaSaaS customers across 50+ enterprise
+                    deployments globally.
+                </p>
+
+                <!-- Performance bars -->
+                <div class="reveal reveal-delay-2" style="margin-bottom:40px;">
+                    <div style="display:flex;flex-direction:column;gap:16px;">
+                        <div>
+                            <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
+                                <span
+                                    style="font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:rgba(0,12,25,0.6);">NovaSaaS</span>
+                                <span
+                                    style="font-family:var(--font-mono);font-size:11px;font-weight:600;color:var(--navy);">94%</span>
+                            </div>
+                            <div style="height:8px;background:rgba(0,12,25,0.08);border-radius:4px;overflow:hidden;">
+                                <div class="perf-bar" data-width="94"
+                                    style="height:100%;width:0;background:var(--navy);border-radius:4px;transition:width 1.5s ease;">
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
+                                <span
+                                    style="font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:rgba(0,12,25,0.4);">Competitor
+                                    A</span>
+                                <span
+                                    style="font-family:var(--font-mono);font-size:11px;color:rgba(0,12,25,0.4);">71%</span>
+                            </div>
+                            <div style="height:8px;background:rgba(0,12,25,0.08);border-radius:4px;overflow:hidden;">
+                                <div class="perf-bar" data-width="71"
+                                    style="height:100%;width:0;background:rgba(0,12,25,0.2);border-radius:4px;transition:width 1.5s ease 0.2s;">
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
+                                <span
+                                    style="font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:rgba(0,12,25,0.4);">Competitor
+                                    B</span>
+                                <span
+                                    style="font-family:var(--font-mono);font-size:11px;color:rgba(0,12,25,0.4);">58%</span>
+                            </div>
+                            <div style="height:8px;background:rgba(0,12,25,0.08);border-radius:4px;overflow:hidden;">
+                                <div class="perf-bar" data-width="58"
+                                    style="height:100%;width:0;background:rgba(0,12,25,0.2);border-radius:4px;transition:width 1.5s ease 0.4s;">
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
+                                <span
+                                    style="font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:rgba(0,12,25,0.4);">Competitor
+                                    C</span>
+                                <span
+                                    style="font-family:var(--font-mono);font-size:11px;color:rgba(0,12,25,0.4);">43%</span>
+                            </div>
+                            <div style="height:8px;background:rgba(0,12,25,0.08);border-radius:4px;overflow:hidden;">
+                                <div class="perf-bar" data-width="43"
+                                    style="height:100%;width:0;background:rgba(0,12,25,0.2);border-radius:4px;transition:width 1.5s ease 0.6s;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p style="font-size:11px;color:rgba(0,12,25,0.35);margin-top:16px;font-family:var(--font-mono);">
+                        Based on independent bake-offs, Q1 2026.</p>
+                </div>
+
+                <a href="#" class="btn-dark reveal reveal-delay-3">View the full benchmark →</a>
+            </section>
+
+            <!-- 03 INTEGRATIONS -->
+            <section class="section-content" id="integrations" data-sidebar-target="03"
+                style="border-top:1px solid var(--border-cream);">
+                <div class="section-eyebrow reveal">Integrations</div>
+                <h2 class="section-heading reveal reveal-delay-1">
+                    Works with any helpdesk or platform
+                </h2>
+                <p class="section-body reveal reveal-delay-2">
+                    <span class="section-step-num">03</span>
+                    Set up NovaSaaS with your existing helpdesk or as part of our full
+                    enterprise suite—with support for all major platforms and custom channels.
+                </p>
+
+                <div class="reveal reveal-delay-2"
+                    style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;border:1px solid var(--border-cream);border-radius:12px;overflow:hidden;margin-bottom:36px;">
+                    <div style="padding:24px;display:flex;flex-direction:column;gap:8px;">
+                        <span style="font-size:20px;">⬡</span>
+                        <span
+                            style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(0,12,25,0.5);">Zendesk</span>
+                        <p style="font-size:13px;color:rgba(0,12,25,0.55);">Native integration, set up in under an hour.
+                        </p>
+                    </div>
+                    <div
+                        style="padding:24px;border-left:1px solid var(--border-cream);display:flex;flex-direction:column;gap:8px;">
+                        <span style="font-size:20px;">⊞</span>
+                        <span
+                            style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(0,12,25,0.5);">Salesforce</span>
+                        <p style="font-size:13px;color:rgba(0,12,25,0.55);">Full bidirectional sync with Service Cloud.
+                        </p>
+                    </div>
+                    <div
+                        style="padding:24px;border-left:1px solid var(--border-cream);display:flex;flex-direction:column;gap:8px;">
+                        <span style="font-size:20px;">◈</span>
+                        <span
+                            style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(0,12,25,0.5);">REST
+                            API</span>
+                        <p style="font-size:13px;color:rgba(0,12,25,0.55);">Build custom integrations with any platform.
+                        </p>
+                    </div>
+                </div>
+
+                <ul style="display:flex;flex-direction:column;gap:12px;margin-bottom:36px;" class="reveal">
+                    <li style="display:flex;gap:12px;align-items:start;font-size:14px;color:rgba(0,12,25,0.65);">
+                        <span style="color:var(--orange);margin-top:2px;flex-shrink:0;">▪</span>Set up in under an hour
+                        with zero data migration needed.
+                    </li>
+                    <li style="display:flex;gap:12px;align-items:start;font-size:14px;color:rgba(0,12,25,0.65);">
+                        <span style="color:var(--orange);margin-top:2px;flex-shrink:0;">▪</span>Integrates into your
+                        current support channels—tickets, email, chat.
+                    </li>
+                    <li style="display:flex;gap:12px;align-items:start;font-size:14px;color:rgba(0,12,25,0.65);">
+                        <span style="color:var(--orange);margin-top:2px;flex-shrink:0;">▪</span>Follows your existing
+                        assignment rules, automations, and reporting.
+                    </li>
+                    <li style="display:flex;gap:12px;align-items:start;font-size:14px;color:rgba(0,12,25,0.65);">
+                        <span style="color:var(--orange);margin-top:2px;flex-shrink:0;">▪</span>Escalates to agents in
+                        your preferred inbox with full context.
+                    </li>
+                </ul>
+
+                <div style="display:flex;gap:12px;flex-wrap:wrap;" class="reveal reveal-delay-1">
+                    <a href="#" class="btn-dark">View all integrations →</a>
+                    <a href="#" class="btn-cream-outline">See setup guide</a>
+                </div>
+            </section>
+
+            <!-- 04 TECHNOLOGY -->
+            <section class="section-content" id="technology" data-sidebar-target="04"
+                style="border-top:1px solid var(--border-cream);">
+                <div class="section-eyebrow reveal">Technology</div>
+                <h2 class="section-heading reveal reveal-delay-1">
+                    Powered by the Nova AI Engine™
+                </h2>
+                <p class="section-body reveal reveal-delay-2">
+                    <span class="section-step-num">04</span>
+                    A patented AI architecture specifically engineered for complex enterprise queries.
+                    Every layer is optimized for accuracy, speed, and reliability—so Nova resolves
+                    more conversations, more effectively than any competing solution.
+                </p>
+                <a href="#" class="btn-dark reveal reveal-delay-3">Learn more about the AI Engine →</a>
+
+                <!-- AI Pipeline steps -->
+                <div style="margin-top:40px;display:flex;flex-direction:column;gap:0;" class="reveal">
+                    <div
+                        style="display:grid;grid-template-columns:24px 1fr;gap:16px;align-items:start;padding:20px 0;border-top:1px solid var(--border-cream);">
+                        <span
+                            style="font-family:var(--font-mono);font-size:10px;color:var(--orange);padding-top:2px;">→</span>
+                        <div>
+                            <div
+                                style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(0,12,25,0.4);margin-bottom:4px;">
+                                Step 1</div>
+                            <div style="font-size:14px;font-weight:600;color:var(--navy);margin-bottom:4px;">Refine the
+                                Query</div>
+                            <div style="font-size:13px;color:rgba(0,12,25,0.55);">Inputs are restructured for maximum
+                                comprehension by the language model.</div>
+                        </div>
+                    </div>
+                    <div
+                        style="display:grid;grid-template-columns:24px 1fr;gap:16px;align-items:start;padding:20px 0;border-top:1px solid var(--border-cream);">
+                        <span
+                            style="font-family:var(--font-mono);font-size:10px;color:var(--orange);padding-top:2px;">→</span>
+                        <div>
+                            <div
+                                style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(0,12,25,0.4);margin-bottom:4px;">
+                                Step 2</div>
+                            <div style="font-size:14px;font-weight:600;color:var(--navy);margin-bottom:4px;">Retrieve
+                                Relevant Content</div>
+                            <div style="font-size:13px;color:rgba(0,12,25,0.55);">Proprietary nova-cx-retrieval model
+                                searches all knowledge sources for the most accurate information.</div>
+                        </div>
+                    </div>
+                    <div
+                        style="display:grid;grid-template-columns:24px 1fr;gap:16px;align-items:start;padding:20px 0;border-top:1px solid var(--border-cream);">
+                        <span
+                            style="font-family:var(--font-mono);font-size:10px;color:var(--orange);padding-top:2px;">→</span>
+                        <div>
+                            <div
+                                style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(0,12,25,0.4);margin-bottom:4px;">
+                                Step 3</div>
+                            <div style="font-size:14px;font-weight:600;color:var(--navy);margin-bottom:4px;">Rerank for
+                                Precision</div>
+                            <div style="font-size:13px;color:rgba(0,12,25,0.55);">nova-cx-reranker scores retrieved
+                                content for relevance and selects the optimal data for the LLM.</div>
+                        </div>
+                    </div>
+                    <div
+                        style="display:grid;grid-template-columns:24px 1fr;gap:16px;align-items:start;padding:20px 0;border-top:1px solid var(--border-cream);">
+                        <span
+                            style="font-family:var(--font-mono);font-size:10px;color:var(--orange);padding-top:2px;">→</span>
+                        <div>
+                            <div
+                                style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(0,12,25,0.4);margin-bottom:4px;">
+                                Step 4</div>
+                            <div style="font-size:14px;font-weight:600;color:var(--navy);margin-bottom:4px;">Generate &
+                                Validate</div>
+                            <div style="font-size:13px;color:rgba(0,12,25,0.55);">Creates responses with the highest
+                                resolution potential, then validates for accuracy and safety before delivery.</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 05 AI TEAM -->
+            <section class="section-content" id="team" data-sidebar-target="05"
+                style="border-top:1px solid var(--border-cream);">
+                <div class="section-eyebrow reveal">AI Team</div>
+                <h2 class="section-heading reveal reveal-delay-1">
+                    Built by a world-class<br>team of AI experts
+                </h2>
+                <p class="section-body reveal reveal-delay-2">
+                    Our AI research team brings together talent from Google DeepMind,
+                    Stanford, MIT, and Carnegie Mellon. We publish cutting-edge research
+                    and are committed to building safe, reliable AI.
+                </p>
+                <div style="display:flex;gap:24px;flex-wrap:wrap;margin-bottom:40px;" class="reveal reveal-delay-2">
+                    <div style="text-align:center;">
+                        <div style="font-family:var(--font-serif);font-size:40px;font-weight:700;color:var(--navy);">42
+                        </div>
+                        <div
+                            style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(0,12,25,0.4);">
+                            AI Researchers</div>
+                    </div>
+                    <div style="width:1px;background:var(--border-cream);flex-shrink:0;"></div>
+                    <div style="text-align:center;">
+                        <div style="font-family:var(--font-serif);font-size:40px;font-weight:700;color:var(--navy);">18
+                        </div>
+                        <div
+                            style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(0,12,25,0.4);">
+                            Published Papers</div>
+                    </div>
+                    <div style="width:1px;background:var(--border-cream);flex-shrink:0;"></div>
+                    <div style="text-align:center;">
+                        <div style="font-family:var(--font-serif);font-size:40px;font-weight:700;color:var(--navy);">3
+                        </div>
+                        <div
+                            style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(0,12,25,0.4);">
+                            Patents Granted</div>
+                    </div>
+                </div>
+                <a href="#" class="btn-dark reveal">Meet the AI team →</a>
+            </section>
+
+            <!-- 06 PRICING -->
+            <section class="section-content" id="pricing" data-sidebar-target="06"
+                style="border-top:1px solid var(--border-cream);">
+                <div class="section-eyebrow reveal">Pricing</div>
+                <h2 class="section-heading reveal reveal-delay-1">Simple, transparent pricing</h2>
+                <p class="section-body reveal reveal-delay-2">No usage surprises. Pay per resolution, not per seat.</p>
+
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;border:1px solid var(--border-cream);border-radius:12px;overflow:hidden;margin-bottom:32px;"
+                    class="reveal reveal-delay-2">
+
+                    <!-- Starter -->
+                    <div style="padding:36px 28px;">
+                        <div
+                            style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(0,12,25,0.4);margin-bottom:16px;">
+                            Starter</div>
+                        <div
+                            style="font-family:var(--font-serif);font-size:48px;font-weight:700;color:var(--navy);line-height:1;">
+                            $0</div>
+                        <div style="font-size:12px;color:rgba(0,12,25,0.4);margin-bottom:20px;">/month · free forever
+                        </div>
+                        <ul
+                            style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px;font-size:13px;color:rgba(0,12,25,0.65);">
+                            <li>Up to 50 resolutions/mo</li>
+                            <li>1 channel</li>
+                            <li>Community support</li>
+                        </ul>
+                        <a href="#" class="btn-cream-outline" style="width:100%;text-align:center;display:block;">Get
+                            started free</a>
+                    </div>
+
+                    <!-- Pro -->
+                    <div
+                        style="padding:36px 28px;border-left:1px solid var(--border-cream);background:var(--navy);color:white;position:relative;">
+                        <div
+                            style="position:absolute;top:16px;right:16px;background:var(--orange);color:white;font-family:var(--font-mono);font-size:9px;letter-spacing:0.1em;text-transform:uppercase;padding:4px 10px;border-radius:100px;">
+                            Popular</div>
+                        <div
+                            style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:16px;">
+                            Pro</div>
+                        <div
+                            style="font-family:var(--font-serif);font-size:48px;font-weight:700;color:white;line-height:1;">
+                            $49</div>
+                        <div style="font-size:12px;color:rgba(255,255,255,0.4);margin-bottom:20px;">/month · billed
+                            annually</div>
+                        <ul
+                            style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px;font-size:13px;color:rgba(255,255,255,0.65);">
+                            <li>Unlimited resolutions</li>
+                            <li>All channels</li>
+                            <li>Priority support</li>
+                            <li>Analytics dashboard</li>
+                        </ul>
+                        <a href="#" class="btn-primary"
+                            style="width:100%;text-align:center;display:block;padding:13px;">Start Pro trial</a>
+                    </div>
+
+                    <!-- Enterprise -->
+                    <div style="padding:36px 28px;border-left:1px solid var(--border-cream);">
+                        <div
+                            style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(0,12,25,0.4);margin-bottom:16px;">
+                            Enterprise</div>
+                        <div
+                            style="font-family:var(--font-serif);font-size:48px;font-weight:700;color:var(--navy);line-height:1;">
+                            Custom</div>
+                        <div style="font-size:12px;color:rgba(0,12,25,0.4);margin-bottom:20px;">Contact us for pricing
+                        </div>
+                        <ul
+                            style="display:flex;flex-direction:column;gap:10px;margin-bottom:28px;font-size:13px;color:rgba(0,12,25,0.65);">
+                            <li>Everything in Pro</li>
+                            <li>SSO / SAML 2.0</li>
+                            <li>Dedicated SLA</li>
+                            <li>Custom contracts</li>
+                        </ul>
+                        <a href="#contact" class="btn-dark" style="width:100%;text-align:center;display:block;">Contact
+                            sales</a>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- ============================================================
+     STATS & TESTIMONIALS — dark navy
+============================================================ -->
+    <section class="stats-section" id="testimonials">
+        <div class="stats-inner">
+            <p class="stats-eyebrow reveal">Proven results</p>
+            <h2 class="stats-heading reveal reveal-delay-1">
+                Trusted by 50,000+ teams<br>across 120 countries
+            </h2>
+
+            <div class="stats-grid reveal reveal-delay-2">
+                <div class="stat-card">
+                    <div class="stat-number">94%</div>
+                    <div class="stat-label">Average resolution rate</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">50k+</div>
+                    <div class="stat-label">Enterprise customers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">38s</div>
+                    <div class="stat-label">Average handle time</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">99%</div>
+                    <div class="stat-label">Customer satisfaction</div>
+                </div>
+            </div>
+
+            <!-- Hero testimonial -->
+            <div class="testimonial-block reveal">
+                <p class="testimonial-quote">
+                    "NovaSaaS is in a completely different league. It's now involved in 99% of conversations
+                    and successfully resolves up to 65% end-to-end—even the more complex ones."
+                </p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">A</div>
+                    <div>
+                        <div class="testimonial-name">Angelo Livanos</div>
+                        <div class="testimonial-role">Vice President of Global Support at Lightspeed</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 testimonial cards -->
+            <div class="testimonials-grid">
+                <div class="tcard">
+                    <div class="tcard-stars">★★★★★</div>
+                    <p class="tcard-quote">"We went from 4-hour response times to 38 seconds. Our team now focuses on
+                        the 6% that truly needs human empathy. This is a game changer."</p>
+                    <div class="tcard-author">
+                        <div class="tcard-avatar" style="background:linear-gradient(135deg,#3b82f6,#8b5cf6);">S</div>
+                        <div>
+                            <div class="tcard-name">Sarah Chen</div>
+                            <div class="tcard-role">CTO · Launchify</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tcard">
+                    <div class="tcard-stars">★★★★★</div>
+                    <p class="tcard-quote">"The integration with Zendesk took 45 minutes. Within a week our resolution
+                        rate climbed from 30% to 91%. I wish we had done this sooner."</p>
+                    <div class="tcard-author">
+                        <div class="tcard-avatar" style="background:linear-gradient(135deg,#10b981,#3b82f6);">M</div>
+                        <div>
+                            <div class="tcard-name">Marcus Johnson</div>
+                            <div class="tcard-role">Head of Support · Orbit</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tcard">
+                    <div class="tcard-stars">★★★★★</div>
+                    <p class="tcard-quote">"The AI Team actually responds to our use case. They helped us build custom
+                        procedures for our fintech compliance requirements. Extraordinary service."</p>
+                    <div class="tcard-author">
+                        <div class="tcard-avatar" style="background:linear-gradient(135deg,#f59e0b,#ef4444);">A</div>
+                        <div>
+                            <div class="tcard-name">Aisha Patel</div>
+                            <div class="tcard-role">CEO · Flowstack</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+     CTA SECTION — cream
+============================================================ -->
+    <section class="cta-section" id="contact">
+        <div class="cta-inner">
+            <div>
+                <h2 class="cta-heading reveal">
+                    Get the #1 AI platform for all your enterprise needs
+                </h2>
+                <p class="cta-body reveal reveal-delay-1">One platform. Every channel. The highest resolution rate on
+                    the market. Start free, scale when you're ready.</p>
+            </div>
+            <div class="cta-right reveal reveal-delay-2">
+                <div class="cta-form">
+                    <input type="email" class="cta-form-input" placeholder="Enter your work email" />
+                    <button class="cta-form-btn">Start free trial</button>
+                </div>
+                <p class="cta-note">No credit card required. 14-day free trial. Cancel anytime.</p>
+                <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                    <a href="#demo" class="btn-cream-outline">View demo →</a>
+                    <a href="#contact" class="btn-cream-outline">Contact sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+     FOOTER
+============================================================ -->
+    <footer class="footer" id="footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+
+                <!-- Brand -->
+                <div>
+                    <span class="footer-brand-logo">NovaSaaS</span>
+                    <p class="footer-brand-desc">The highest-performing AI platform for enterprise customer service.
+                        Resolve more, with less effort.</p>
+                    <div class="footer-social">
+                        <button class="social-btn" aria-label="Twitter/X"><i
+                                class="fa-brands fa-x-twitter"></i></button>
+                        <button class="social-btn" aria-label="LinkedIn"><i
+                                class="fa-brands fa-linkedin-in"></i></button>
+                        <button class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></button>
+                        <button class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></button>
+                    </div>
+                </div>
+
+                <!-- Product -->
+                <div>
+                    <div class="footer-col-title">Product</div>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">AI Agent Overview</a>
+                        <a href="#" class="footer-link">Channels</a>
+                        <a href="#" class="footer-link">Integrations</a>
+                        <a href="#" class="footer-link">Voice</a>
+                        <a href="#" class="footer-link">Analytics</a>
+                        <a href="#pricing" class="footer-link">Pricing</a>
+                    </div>
+                </div>
+
+                <!-- AI Technology -->
+                <div>
+                    <div class="footer-col-title">AI Technology</div>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">AI Engine</a>
+                        <a href="#" class="footer-link">Custom Models</a>
+                        <a href="#" class="footer-link">AI Research ↗</a>
+                        <a href="#" class="footer-link">Safety & Reliability</a>
+                        <a href="#" class="footer-link">Trust Center</a>
+                    </div>
+                </div>
+
+                <!-- Resources -->
+                <div>
+                    <div class="footer-col-title">Resources</div>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Customers</a>
+                        <a href="#" class="footer-link">Blog</a>
+                        <a href="#" class="footer-link">Help Center</a>
+                        <a href="#" class="footer-link">Developer Docs ↗</a>
+                        <a href="#" class="footer-link">Changelog</a>
+                    </div>
+                </div>
+
+                <!-- Company -->
+                <div>
+                    <div class="footer-col-title">Company</div>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">About</a>
+                        <a href="#" class="footer-link">Careers <span
+                                style="font-family:var(--font-mono);font-size:9px;background:rgba(34,197,94,0.15);color:#16a34a;padding:2px 6px;border-radius:100px;letter-spacing:0.06em;">Hiring</span></a>
+                        <a href="#" class="footer-link">Press</a>
+                        <a href="#contact" class="footer-link">Contact</a>
+                        <a href="#" class="footer-link">View Demo</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom bar -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <span>An enterprise-grade AI product.</span>
+                    <span style="margin-left:16px;">&copy; 2026 NovaSaaS, Inc. All rights reserved.</span>
+                </div>
+                <div class="footer-bottom-links">
+                    <a href="#" class="footer-bottom-link">Terms</a>
+                    <a href="#" class="footer-bottom-link">Privacy</a>
+                    <a href="#" class="footer-bottom-link">Cookies</a>
+                    <a href="#" class="footer-bottom-link">Security</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
